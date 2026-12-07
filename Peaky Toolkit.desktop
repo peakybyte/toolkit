@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Peaky Toolkit
+Comment=GPU Tuning
+Exec=/usr/bin/python3 -c "import os,sys,pathlib,urllib.parse; p=sys.argv[1]; p=urllib.parse.unquote(urllib.parse.urlsplit(p).path) if p.startswith('file:') else p; v=pathlib.Path.home()/'.venvs/peaky/bin/python'; i=str(v) if v.is_file() else sys.executable; os.execv(i,[i,str(pathlib.Path(p).parent/'toolkit.py')])" %k
+Icon=/home/deck/Downloads/peaky-toolkit (6)/peaky-toolkit/peaky-logo.jpg
+Terminal=false
+Categories=System;
