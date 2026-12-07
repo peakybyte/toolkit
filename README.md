@@ -1,4 +1,4 @@
-# Peaky Byte Performance Toolkit v0.3.3 Alpha
+# Peaky Byte Performance Toolkit v1.0.0
 
 Peaky Toolkit tunes supported AMD GPUs on SteamOS. The **GPU Tuning** tab lets you adjust the maximum GPU and VRAM clocks and the GPU voltage offset. It reads current values and supported ranges from the driver, provides presets, and saves and loads JSON profiles. Loading a JSON profile fills in the controls so you can review the values before applying them.
 
